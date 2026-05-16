@@ -84,7 +84,7 @@ The model demonstrates strong generalization capability with minimal overfitting
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/income-prediction-dashboard.git
+git clone https://github.com/Adarsh07a/-Income-Prediction-Intelligence.git
 ```
 
 Move into the project folder:
